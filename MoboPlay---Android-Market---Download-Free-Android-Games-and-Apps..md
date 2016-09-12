@@ -1,26 +1,26 @@
 # MoboPlay for PC
 
-Android device manager for PC, includes free download Android apps, Android file transfer, data backup and recovery software.
+MoboPlay lets you manage Android/iOS devices from computer, and download the hottest apps and games for FREE.
 
-MoboPlay is a free PC software, Android device manager and free iTunes supplementary tool that helps you:
+MANAGE, TRANSFER AND SYNC:
+- Apk install and update, move apps to SD card and export apps to computer - you can do all these directly with your desktop or laptop.
+- Easily transfer and share your photos, music and videos between computer and mobile devices, including even iPhone and iPad.
+- Organize and sync contacts and messages.
 
-- Easily manage and control everything on your Android & iOS devices from computer.
+BACKUP AND RESTORE:
+- Backup and restore contacts, sms, call logs, images, app data and music. Never lose important data again.
 
-- Sync, transfer and back up any data among different devices, including Android phone, Android tablet, iPhone, iPad and computer.
+FREE APPS AND GAMES:
+- Discover and download your favorite Android apps and games for FREE, without register needed.
+- Download and enjoy the hottest games like Pokemon Go and Clash Royale!
 
-- Discover and download awesome content for your Android and iOS devices right from your desktop or laptop. Customize wallpaper and DIY ringtones of your own!
+Additional Features:
+- Connect the mobile devices to computer through either USB cable or Wi-Fi network.
+- File Manager: View and organize the files on mobile phone or tablet from PC.
+- Full Screen: Display the mobile device screen on computer in real time.
+- Space Cleaner (for Android): Clean up junk files and useless cache to save device storage.
 
-- And when I say everything and any data, I mean apps, games, contacts, messages, photos, music, videos, software, files, documents, etc.
-
-MORE YOU SHOULD KNOW ABOUT MoboPlay:
-
-MoboPlay is the best PC-based mobile device management software, for both Android and iOS users.
-
-This software is compatible with Windows XP/7/8/8.1/10, enables you to connect your mobile phone to PC through a USB cable or WiFi, and supports most Android and iOS operating systems.
-
-You can use MoboPlay as an Android software market and an Android file transfer, to download apps and games on PC, full version and free, and then install them to your mobile phones directly!
-
-As for iOS devices, MoboPlay is the best substitute for iTunes, to provide useful and convenient additional functions, such as screenshot and music download and transfer, for your iPhone device.
+Note: MoboPlay for PC runs on computer, and is compatible with Windows XP/7/8/8.1/10.
 
 ### Screenshots
 
@@ -28,7 +28,9 @@ As for iOS devices, MoboPlay is the best substitute for iTunes, to provide usefu
 
 ![](http://dl1.cbsistatic.com/i/2016/09/01/3a6d690f-1050-485a-9229-7d810f7e92ad/e0240040b5053be08d48bae009c1b4d8/imgingest-1316244227402018092.png)
 
-### Contact Us
+### SUPPORT
+
+Are you having questions or problems? Contact us by using the contact methods listed below and stay tuned!
 
 Website: http://www.moboplay.com
 
